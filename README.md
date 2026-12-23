@@ -21,6 +21,7 @@ The disciplines are selected for your task rather than fixed in advance.
    Missing evidence and inaccessible sources are reported explicitly.
 4. Three rounds: independent positions or ideas → critique and development → review of the conclusion.
 5. You receive options, supporting evidence, key disagreements, limitations, and a validation plan.
+   For a selected test or supported action, that plan is expanded into steps and fallback paths.
 
 There are two modes. **Expert review** evaluates existing options. **Brainstorming**
 generates ideas without early scoring, then develops and tests the strongest candidates.
@@ -31,7 +32,25 @@ Participants are **AI simulations of professional perspectives**, not invited hu
 Agreement does not establish truth, and scores are not probabilities of success.
 Sources, objections, and uncertainty matter more than a recognizable name.
 
-## New in 1.2.1
+## New in 1.2.2
+
+- **Decision plan:** for `candidate_for_test` and `action_supported`, expand the
+  recommendation into a 3–7 step plan (“step → expected result”) plus fallback
+  paths B/C with an explicit observable switch trigger.
+- **Optional “Developing thinking” block:** on request, or when the review exposes
+  a framing blind spot — blind spots in the original question, one mental model
+  that best unpacks the case, and what to carry forward.
+- **Council anti-patterns:** unanimous R1 agreement means the scope is too narrow
+  and a counter-position should be added; vague “find a balance between X and Y”
+  synthesis is not allowed; a role applies its school’s method rather than
+  mimicking a celebrity’s catchphrases.
+
+See [output and cost](references/output-and-cost.md) and the
+[workflow](references/workflow.md) (Russian).
+Package version is 1.2.2; the session protocol remains 1.2.
+This is an instruction update, not a measured improvement in decision quality.
+
+## Features from 1.2.1
 
 - **Final editorial pass:** a short, self-contained answer first, then the detail
   needed for the task, with sources and the selected round journal kept accessible.
@@ -43,7 +62,6 @@ Sources, objections, and uncertainty matter more than a recognizable name.
   This is an instruction update, not a measured readability improvement.
 
 See the [editorial pass](references/editorial-pass.md) (Russian).
-Package version is 1.2.1; the session protocol remains 1.2.
 
 ## Features from 1.2
 
@@ -226,4 +244,4 @@ Read more: [workflow](references/workflow.md),
 [compatibility](references/runtime-compatibility.md).
 These supporting documents are currently in Russian.
 
-Version 1.2.1. [MIT](LICENSE). [Sources and credits](references/credits.md).
+Version 1.2.2. [MIT](LICENSE). [Sources and credits](references/credits.md).
